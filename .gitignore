@@ -24,3 +24,6 @@ Thumbs.db
 # AI 도구(내부 상태) — 앱 코드가 아니므로 공개 저장소에서 제외
 /.bkit/
 /.claude/
+
+.vercel
+.env*

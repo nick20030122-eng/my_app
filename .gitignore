@@ -1,0 +1,26 @@
+# 의존성
+/node_modules
+
+# Next.js 빌드 산출물
+/.next/
+/out/
+
+# 환경변수 / 비밀 정보 (절대 커밋 금지 — CLAUDE.md 규칙)
+.env
+.env.*
+!.env.example
+
+# 로그
+*.log
+npm-debug.log*
+
+# 시스템 파일
+.DS_Store
+Thumbs.db
+
+# 임시 정리 폴더 (삭제 대기 — CLAUDE.md 규칙)
+/trash-can/
+
+# AI 도구(내부 상태) — 앱 코드가 아니므로 공개 저장소에서 제외
+/.bkit/
+/.claude/

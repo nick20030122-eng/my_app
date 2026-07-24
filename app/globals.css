@@ -1,0 +1,27 @@
+/* Tailwind CSS v4 전체 불러오기 */
+@import "tailwindcss";
+
+/* 브랜드 디자인 토큰 — 로고 색(남색 #003668 · 빨강 #e6002d)에서 추출.
+   Tailwind v4 @theme에 넣으면 bg-navy-700 / text-navy-700 같은 유틸리티가 자동 생성된다. */
+@theme {
+  --color-navy-50: #eef3f9;
+  --color-navy-100: #dbe6f1;
+  --color-navy-200: #b7cbe0;
+  --color-navy-500: #2d5985;
+  --color-navy-600: #1f3a5f;
+  --color-navy-700: #003668; /* 로고 남색 (기본 강조색) */
+  --color-navy-800: #002a52;
+  --color-brand-red: #e6002d; /* 로고 빨강 (아주 좁게만 사용) */
+}
+
+/* 기본 배경/글자색 (DESIGN 가이드: 흰 배경 + 남색 글자).
+   상단에 남색 기운의 은은한 그라데이션을 깔아 관공서 느낌은 피하되 신뢰감을 준다. */
+body {
+  color: #1f3a5f;
+  background:
+    radial-gradient(900px 420px at 50% -220px, #e7eff8, transparent 70%),
+    #ffffff;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}

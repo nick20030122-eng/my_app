@@ -25,5 +25,8 @@ Thumbs.db
 /.bkit/
 /.claude/
 
+# 발표 자료(PPT) — 폴더엔 두되 공개 저장소엔 올리지 않음
+*.pptx
+
 .vercel
 .env*
